@@ -1,0 +1,15 @@
+{
+  "name": "Q3 Corporate",
+  "dataColors": ["#1F4E79","#2E86C1","#85C1E9","#F39C12","#7F8C8D","#27AE60","#C0392B","#AAB7B8"],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#1F4E79",
+  "good": "#27AE60",
+  "neutral": "#F39C12",
+  "bad": "#C0392B",
+  "textClasses": {
+    "title":   { "fontSize": 18, "fontFace": "Segoe UI Semibold", "color": "#252423" },
+    "label":   { "fontSize": 14, "fontFace": "Segoe UI", "color": "#605E5C" },
+    "callout": { "fontSize": 32, "fontFace": "Segoe UI Semibold", "color": "#1F4E79" }
+  }
+}
